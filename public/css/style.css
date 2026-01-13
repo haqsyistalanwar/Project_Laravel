@@ -1,0 +1,435 @@
+/* ================= RESET & GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000, #120000, #2a0000, #000000);
+    color: #f1f1f1;
+}
+
+/* ================= LOGIN PAGE ================= */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 350px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.4);
+    text-align: center;
+}
+
+.login-logo {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ff0000, #5a0000, #000000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8);
+}
+
+.login-box h2 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #111;
+    border: 1px solid #ff000066;
+    border-radius: 8px;
+    color: #fff;
+    outline: none;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #ff0000;
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    width: 80%;
+    margin-inline: auto;
+}
+
+@media (max-width: 992px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    padding: 30px 0;
+}
+
+.navbar-box {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-box .menu {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.navbar-box .menu li {
+    list-style: none;
+}
+
+.navbar-box .menu li a {
+    text-decoration: none;
+    color: #f5f5f5;
+}
+
+/* ================= HERO ================= */
+.hero {
+    margin-block: 70px;
+}
+
+.hero-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-box img {
+    width: 240px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.6);
+}
+
+.hero-box h1 {
+    font-size: 60px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.hero-box h1 span {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+@media (max-width: 769px) {
+    .hero-box h1 {
+        font-size: 45px;
+    }
+}
+
+/* ================= SECTION LOGO ================= */
+.section-logo {
+    width: 70px;
+    height: 70px;
+    margin: -35px auto 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ff0000, #5a0000, #000000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8),
+                0 0 50px rgba(255, 0, 0, 0.4);
+}
+
+.section-logo span {
+    font-weight: 700;
+    font-size: 18px;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+/* ================= TENTANG ================= */
+.tentang {
+    background: linear-gradient(to bottom, #1a0000, #000000);
+    padding: 50px 0;
+}
+
+#tentang {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #ff0000;
+}
+
+.tentang-box .box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+.tentang-box .box img {
+    width: 220px;
+    padding: 8px 8px 0;
+    background: #a10000ab;
+    border-radius: 14px;
+    margin-inline: auto;
+}
+
+.tentang-box .box p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+
+.tentang-box .box p span {
+    color: #ff0000;
+    font-weight: 600;
+}
+
+.tentang-box .box a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tentang-box .box a:hover {
+    background: #ff0000;
+    color: #000;
+}
+
+@media (max-width: 992px) {
+    .tentang-box .box {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* ================= SKILL ================= */
+.skill {
+    padding: 60px 0;
+    background: linear-gradient(to bottom, #000000, #1a0000, #000000);
+}
+
+.skill h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #ff0000;
+}
+
+.skill-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 0, 0, 0.6);
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.skill-card img {
+    width: 55px;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    color: #ff0000;
+    margin-bottom: 6px;
+}
+
+.skill-card span {
+    font-size: 13px;
+    color: #cfcfcf;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 22px rgba(255, 0, 0, 0.7);
+}
+
+/* ================= TOOLS ================= */
+.tools {
+    margin-top: 20px;
+}
+
+.tools-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    transition: 0.15s ease;
+}
+
+.tools-box img {
+    width: 50px;
+    display: block;
+}
+
+.tools-desc h3 {
+    font-size: 16px;
+}
+
+.tools-desc p {
+    font-size: 14px;
+}
+
+.tools-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px rgba(255, 0, 0, 0.6);
+    background: rgba(255, 0, 0, 0.1);
+}
+
+/* ================= ANIMATION ================= */
+.skill-card,
+.tools-box {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.5s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= PROYEK ================= */
+.proyek {
+    padding: 80px 0;
+}
+
+.proyek-desc {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.proyek-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.proyek-card {
+    background: rgba(0,0,0,0.75);
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.proyek-card:hover {
+    transform: translateY(-6px);
+}
+
+.proyek-card img {
+    width: 100%;
+    height: 160px;      /* 👉 DIKECILIN */
+    object-fit: cover; /* 👉 BIAR RAPI */
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.proyek-card a {
+    color: #00ffcc;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.proyek-desc span {
+    color: #ff0000;
+    font-weight: 600;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    padding: 60px 0;
+    background: linear-gradient(to bottom, #000000, #1a0000, #000000);
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #ff0000;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.contact-list .item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 0, 0, 0.6);
+    transition: 0.3s ease;
+}
+
+.contact-list .item:hover {
+    transform: translateX(6px);
+    box-shadow: 0 0 22px rgba(255, 0, 0, 0.7);
+    background: rgba(255, 0, 0, 0.12);
+}
+
+.contact-list img {
+    width: 26px;
+    height: 26px;
+}
+
+.contact-list a {
+    color: #f1f1f1;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.contact-list a:hover {
+    color: #ff0000;
+}
